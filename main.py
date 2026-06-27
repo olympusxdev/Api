@@ -8,10 +8,9 @@ app = Flask(__name__)
 
 # ================= SOURCE =================
 
-SOURCE_API = "https://necessary-ensemble-view-set.trycloudflare.com/search"
+API_URL = "https://minds-examines-antique-flag.trycloudflare.com/search"
 
-# คีย์ของเว็บหลัก
-SOURCE_KEY = "KEY-8589AFF99B19"
+API_KEY = "KEY-9DA3DA9CC6D1"
 
 # ================= NETWORK =================
 
